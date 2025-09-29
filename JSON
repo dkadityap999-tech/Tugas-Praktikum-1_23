@@ -1,0 +1,16 @@
+<?php
+// Membuat variabel array
+$array = [
+    "nama" => "dk aditya pratama",
+    "umur" => 23,
+    "pekerjaan" => "Pengangguran",
+    "hobi" => ["volly", "gaming", "travelling"]
+];
+
+// Encode array ke dalam format JSON
+$json_data = json_encode($array);
+
+// Menampilkan JSON hasil encode
+echo "JSON Encode:\n";
+echo $json_data;
+?>
